@@ -41,7 +41,8 @@ header .logo img{height:58px;width:auto}
 @media(max-width:760px){header .logo img{height:50px}.nav{min-height:64px}}
 .logo .c{color:var(--sky)} .logo .b{color:var(--sun)}
 .logo small{display:block;font-family:"Noto Sans TC";font-size:.62rem;font-weight:700;color:var(--muted);letter-spacing:.18em;margin-top:-8px}
-.nav nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none;flex:1 1 auto;min-width:0}
+.nav>.cta{flex:none;text-decoration:none;font-weight:700;font-size:.9rem;padding:10px 12px;border-radius:999px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
 .nav nav::-webkit-scrollbar{display:none}
 .nav nav a{text-decoration:none;font-weight:700;font-size:.95rem;padding:10px 12px;border-radius:999px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
 .nav nav a:hover{background:var(--pink-soft)}
@@ -51,7 +52,7 @@ header .logo img{height:58px;width:auto}
 .lang-toggle:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 header .wrap{width:min(1260px,100% - 40px)}
 .nav nav a{padding:10px 8px;font-size:.9rem}
-@media(max-width:760px){.nav nav a:not(.cta){display:none}}
+@media(max-width:760px){.nav{gap:8px}.nav nav a{display:none}.lang-toggle{padding:8px 12px}.nav>.cta{padding:8px 10px;font-size:.85rem}}
 /* hero */
 .hero{padding:44px 0 56px;background:
   radial-gradient(560px 320px at 88% -40px,#ffd9e8 0,transparent 65%),
@@ -299,9 +300,9 @@ footer p{margin:10px 0 0;font-size:.92rem}
       <a href="#partner">加盟合作</a>
       <a href="#faq">常見問題</a>
       <a href="#contact">聯絡我們</a>
-      <button type="button" id="langToggle" class="lang-toggle" aria-pressed="false" aria-label="Switch to English">ENG</button>
-      <a class="cta" href="https://wa.me/85262056412?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2Candy%20Bear%E6%B4%BB%E5%8B%95%E6%9C%8D%E5%8B%99" target="_blank" rel="noopener">WhatsApp 查詢</a>
     </nav>
+    <button type="button" id="langToggle" class="lang-toggle" aria-pressed="false" aria-label="Switch to English">ENG</button>
+    <a class="cta" href="https://wa.me/85262056412?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2Candy%20Bear%E6%B4%BB%E5%8B%95%E6%9C%8D%E5%8B%99" target="_blank" rel="noopener">WhatsApp 查詢</a>
   </div>
 </header>
 
